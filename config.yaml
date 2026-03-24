@@ -1,0 +1,25 @@
+model:
+  num_layers: 6
+  d_model: 384
+  num_heads: 6
+  d_ff: 1536
+  vocab_size: 65
+  context_length: 64
+  rmsnorm_eps: 1.0e-6
+
+training:
+  batch_size: 256
+  num_epochs: 20
+  learning_rate: 1.0e-3
+  val_batches: 10
+  seed: 0
+
+data:
+  path: data/public.txt
+  tokenizer_path: data/char_tokenizer.json
+  val_split: 0.1
+
+submission:
+  url: https://wesmogs.ngrok.pizza/score
+  path: submission.zip
+  timeout: 300
